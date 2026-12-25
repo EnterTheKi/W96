@@ -452,7 +452,7 @@ body {
 .rounded-2xl { border-radius: 1rem; }
 .overflow-hidden { overflow: hidden; }
 
-.bg-gradient-to-b { background-image: linear-gradient(to bottom, var(--gray-900), var(--black)); }
+.bg-gradient-to-b { background-color: var(--black); }
 .bg-black\/30 { background-color: rgba(0, 0, 0, 0.3); }
 .bg-black\/40 { background-color: rgba(0, 0, 0, 0.4); }
 .bg-white\/5 { background-color: rgba(var(--white-rgb), 0.05); }
@@ -2488,3 +2488,7 @@ body.theme-yvyy .moon-icon {
     gap: 1.5rem;
   }
 }
+
+.glitch { animation: none !important; }
+
+.cursor-particles { display: none; }
